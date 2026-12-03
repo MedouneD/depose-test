@@ -6,11 +6,11 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
 <title>TEST dépose photos</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <h1>TEST dépose photos</h1>
-<p class="sous">Page d'essai (étape B). Les fichiers vont dans deux dossiers de TEST sur le Drive de medoune.evenement.</p>
+<p class="sous">Page d'essai (étape B, version <span id="version"></span>). Les fichiers vont dans deux dossiers de TEST sur le Drive de medoune.evenement.</p>
 
 <div id="ecranCode" class="bloc">
   <label for="code">Code d'accès</label>
@@ -23,13 +23,16 @@
   <div class="bloc">
     <label for="docs">Documents (feuille d'événement, facture…)</label>
     <input id="docs" type="file" accept="image/*,application/pdf" multiple>
-    <p class="info">Va dans « TEST dépose - Prod ». Photo prise à l'appareil, galerie ou PDF.</p>
+    <p class="info">Va dans « TEST dépose - Prod ». Chaque choix s'ajoute à la liste.</p>
+    <ul id="choixDocs" class="choix"></ul>
   </div>
   <div class="bloc">
     <label for="medias">Photos et vidéos</label>
     <input id="medias" type="file" accept="image/*,video/*" multiple>
-    <p class="info">Va dans « TEST dépose - Arrivée ».</p>
+    <p class="info">Va dans « TEST dépose - Arrivée ». Chaque choix s'ajoute à la liste.</p>
+    <ul id="choixMedias" class="choix"></ul>
   </div>
+  <p id="compteur" class="compteur"></p>
   <button id="envoyer">Envoyer</button>
   <p id="etat" class="info"></p>
   <div id="liste"></div>
@@ -40,6 +43,6 @@
 </div>
 
 <script src="config.js"></script>
-<script src="depose.js"></script>
+<script src="depose.js?v=2"></script>
 </body>
 </html>
