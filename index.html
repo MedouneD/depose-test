@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>TEST dépose photos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>TEST dépose photos</h1>
+<p class="sous">Page d'essai (étape B). Les fichiers vont dans deux dossiers de TEST sur le Drive de medoune.evenement.</p>
+
+<div id="ecranCode" class="bloc">
+  <label for="code">Code d'accès</label>
+  <input id="code" inputmode="numeric" autocomplete="off" maxlength="12">
+  <p></p><button id="valider">Entrer</button>
+  <p id="msgCode" class="info"></p>
+</div>
+
+<div id="ecranDepot" class="cache">
+  <div class="bloc">
+    <label for="docs">Documents (feuille d'événement, facture…)</label>
+    <input id="docs" type="file" accept="image/*,application/pdf" multiple>
+    <p class="info">Va dans « TEST dépose - Prod ». Photo prise à l'appareil, galerie ou PDF.</p>
+  </div>
+  <div class="bloc">
+    <label for="medias">Photos et vidéos</label>
+    <input id="medias" type="file" accept="image/*,video/*" multiple>
+    <p class="info">Va dans « TEST dépose - Arrivée ».</p>
+  </div>
+  <button id="envoyer">Envoyer</button>
+  <p id="etat" class="info"></p>
+  <div id="liste"></div>
+  <div class="bloc"><b>Résultat</b>
+    <table><thead><tr><th>Fichier</th><th>Envoyé</th><th>Reçu sur Drive</th><th></th></tr></thead><tbody id="resultats"></tbody></table>
+    <p class="info" id="places"></p>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="depose.js"></script>
+</body>
+</html>
